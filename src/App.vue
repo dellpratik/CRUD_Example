@@ -111,7 +111,7 @@ function clearForm() {
   <div class="container mt-5">
 
     <h2 class="text-center mb-4">
-      Student Management System !
+      Student Management System
     </h2>
 
     <!-- Student Form -->
